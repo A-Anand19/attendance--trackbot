@@ -120,4 +120,5 @@ if __name__ == "__main__":
     ]
 
     saved_file = generate_attendance_chart(sample_summary)
-    print(f"Sample chart saved to: {saved_file}")
+    print(f"Sample chart saved to: {saved_file}") 
+    
